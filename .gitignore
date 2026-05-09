@@ -1,0 +1,12 @@
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+ENV/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+downloads/
+.DS_Store
